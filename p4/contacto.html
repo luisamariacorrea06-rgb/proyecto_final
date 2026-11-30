@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luisa Ecoritual | Contacto</title>
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+
+<body>
+
+    <div class="barra-navegador">
+        <span class="puntos">...</span>
+        <span class="direccion">https://www.ecoritual.com/contacto</span>
+    </div>
+
+
+    <header class="encabezado">
+        <a href="index.html" class="logo">EcoRitual</a>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html" class="activa">Contacto</a>
+        </nav>
+        <button id="boton-tema">Modo oscuro</button>
+    </header>
+
+    <main class="pagina-contacto">
+
+        <section class="introduccion-contacto">
+            <h1>Contáctanos</h1>
+
+            <p>
+                ¿Tienes dudas sobre un producto o quieres hacer un pedido?
+                Escríbenos y te responderemos lo antes posible.
+            </p>
+            <img src="https://mistiflora.mx/cdn/shop/articles/jabones-artesanales-con-propiedades-terapeuticas-mas-que-solo-limpieza.jpg?v=1738825386" alt="Atención al cliente EcoRitual" class="foto-banner">
+        </section>
+
+        <div class="columnas-contacto">
+
+            <section class="panel-contacto">
+                <h2>Envíanos un mensaje</h2>
+
+                <form action="mailto:hola@ecoritual.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <label for="nombre">Nombre</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        autocomplete="name"
+                        required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="correo"
+                        autocomplete="email"
+                        required>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        required></textarea>
+
+                    <button type="submit" class="boton">
+                        Enviar mensaje
+                    </button>
+
+                    <p class="nota">
+                        Para enviar el mensaje se necesita
+                        un programa de correo configurado.
+                    </p>
+
+                </form>
+            </section>
+
+            <aside class="panel-contacto informacion">
+
+                <h2>Información de contacto</h2>
+
+                <ul class="informacion-lista">
+
+                    <li>
+                        <span class="icono">💬</span>
+                        <p>
+                            <strong>WhatsApp:</strong>
+                            <a href="tel:+573001234567" target="_blank" rel="noopener">
+                                +573001234567
+                            </a>
+                        </p>
+                    </li>
+
+                    <li>
+                        <span class="icono">✉️</span>
+                        <p>
+                            <strong>Correo:</strong>
+                            <a href="mailto:hola@ecoritual.com">
+                                hola@ecoritual.com
+                            </a>
+                        </p>
+                    </li>
+
+                    <li>
+                        <span class="icono">🕘</span>
+                        <p>
+                            <strong>Horario:</strong>
+                            Lunes a viernes, 9:00 - 18:00<br>
+                            Sábados, 9:00 - 13:00
+                        </p>
+                    </li>
+
+                </ul>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="pie">
+        <span>© 2026 EcoRitual</span>
+        <span>|</span>
+        <a href="#terminos">Términos</a>
+        <span>|</span>
+        <a href="#privacidad">Privacidad</a>
+    </footer>
+    <script src="js/contacto.js"></script>
+</body>
+</html>

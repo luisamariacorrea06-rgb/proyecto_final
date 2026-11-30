@@ -1,0 +1,151 @@
+:root{
+    --color-primario:#bc029a;
+    --color-fondo-pagina:rgb(247, 208, 242);
+    --color-fondo-tarjeta:rgba(223, 95, 206, 0.6);
+    --color-texto:#b55bae;
+    --color-texto-secundario:#dbaaef;
+    --espaciado:20px;
+    --radio-borde:10px
+}
+
+.oscuro {
+    --color-primario:#bd6df6;
+    --color-fondo-pagina:rgb(253, 122, 164);
+    --color-fondo-tarjeta:rgba(248, 2, 51, 0.785);
+    --color-texto:#fdb6d1;
+    --color-texto-secundario:#f481cc;
+}
+
+/* Base  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto);
+    padding: 30px;
+}
+
+/*  Rótulo superior */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color-texto);
+    margin-bottom: var(--espaciado);
+}
+
+/*  Barra de navegación  */
+header {
+    width: 90%;
+    margin: 0 auto;
+    padding: var(--espaciado);
+    background-color:var(--color-texto-secundario);
+    border-radius: var(--radio-borde);
+}
+
+/* Logo a la izquierda */
+.logo {
+    display: inline-block;
+    width: 20%;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--color-texto);
+}
+
+/* Menú a la derecha (queda en la misma línea que el logo) */
+nav {
+    display: inline-block;
+    width: 78%;
+    text-align: right;
+}
+
+nav a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+    margin-left: 25px;
+    cursor: pointer;
+}
+
+/*  Sección principal */
+main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.web {
+    text-align: center;
+    padding: 60px var(--espaciado);
+}
+
+.web h1 {
+    font-size: 56px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: var(--espaciado);
+}
+
+.web p {
+    font-size: 22px;
+    color: var(--color-texto);
+    margin-bottom: 30px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/*  Tarjetas  */
+.tarjetas {
+    display: flex;
+}
+
+.tarjeta {
+    width: 30%;
+    margin: 1.5%;
+    padding: 20px;
+    background-color: var(--espaciado);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 4px 10px #97b9ec;
+}
+
+.tarjeta h2 {
+    text-align: left;
+    font-size: 20px;
+    color: var(--color-texto);
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--color-texto-secundario);
+}
+
+#boton-tema{
+    padding: 15px 40px;
+    display: inline-block;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+    background-color: var(--color-primario);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+
+}

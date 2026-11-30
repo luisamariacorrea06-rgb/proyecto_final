@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portafolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="contenedor"> <!--menu-->
+        <header class="menu">
+            <a class="logo" href="index.html">LC</a>
+
+            <!--zona de navegación-->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Sobre mi</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="boton-oscuro">Modo oscuro</button>
+        </header>
+
+        <!--sección portada-->
+        <section class="portada">
+
+            <div class="portada-texto">
+                <h1>Hola soy Luisa Correa</h1>
+                <h2>Estudiante de ADSO</h2>
+                <p>Creo páginas web modernas con HTML, CSS y JAVASCRIPT</p>
+                <div class="botones">
+                    <a href="proyectos.html" class="boton boton-azul">Ver proyectos</a>
+                    <a href="contacto.html" class="boton boton-oscuro">Contactar</a>
+                </div>
+            </div>
+            <img src="img/WhatsApp Image 2026-10-30 at 4.23.36 PM.jpeg" alt="foto">
+        </section>
+
+        <!--proyectos destacados-->
+        <section class="seccion">
+            <h3>Proyectos destacados</h3>
+
+            <div class="proyectos">
+                <!--tarjeta 1-->
+                <a href="p1/index.html" target="_blank" class="proyecto" >
+                    <div class="imagen-proyecto fondo-morado">Mis tareas
+                        <img src="img/hoja de vida.png" alt="hoja de vida">
+                        <h4>Hoja de vida</h4>
+                        <p>Demostración de una hoja de vida,con mis habilidades e información de contacto</p>
+                        <div class="etiquetas">
+                            <span class="etiqueta html">HTML</span>
+                            <span class="etiqueta css">CSS</span>
+                            <span class="etiqueta js">JS</span>
+                        </div>
+                    </div>
+                    <span class="ver-mas">Ver proyecto -></span>
+                </a>
+
+                <!--tarjeta 2-->
+                <a href="p2/index.html" class="proyecto" target="_blank">
+                    <div class="imagen-proyecto fondo-azul">Practica tailwind sencilla
+                        <img src="img/Captura de pantalla 2026-11-25 115315.png" alt="">
+                        <h4>Practica</h4>
+                        <p>Practica sencilla con tailwind</p>
+                    </div>
+                    <span class="ver-mas">Ver proyecto -></span>
+                </a>
+
+                <!--tarjeta 3-->
+                <a href="p3/index.html" class="proyecto" target="_blank">
+                    <div class="imagen-proyecto fondo-oscuro"> Impulsa tu negocio
+                        <img src="img/Captura de pantalla 2026-11-25 120239.png" alt="">
+                        <h4>Soluciones Inteligentes</h4>
+                        <p>Landing page responsive para una empresa tecnológica, con tarjetas de servicios y botón de modo oscuro.</p>
+                    </div>
+                    <span class="ver-mas">Ver proyecto -></span>
+                </a>
+            </div>
+        </section>
+        <footer>
+            <p>2026 Luisa Maria Correa - Estudiante de ADSO</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

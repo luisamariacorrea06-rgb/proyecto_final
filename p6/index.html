@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Input radio (oculto al inicio del body) -->
+     <input type="radio" name="navegacion" id="tab-inicio" class="tab-input" checked>
+     <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">
+     <input type="radio" name="navegacion" id="tab-servicios" class="tab-input">
+     <input type="radio" name="navegacion" id="tab-portafolio" class="tab-input">
+     <input type="radio" name="navegacion" id="tab-contacto" class="tab-input">
+
+    <!--header superior-->
+     <header>
+        <div class="logo-area">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?fm=jpg%22" alt="">
+            <h1>Mi sitio web</h1>
+        </div>
+
+        <div class="header-info">
+            <span>Panel de Control</span>
+        </div>
+     </header>
+
+    <!--Contenedor general de la pagina-->
+     <div class="app-container">
+        <!--navegacion lateral (izquierda)-->
+        <aside>
+            <h3>Menu Principal</h3>
+            <label for="tab-inicio" class="tab-label">Inicio </label>
+            <label for="tab-nosotros" class="tab-label">nosotros </label>
+            <label for="tab-servicios" class="tab-label">servicios </label>
+            <label for="tab-portafolio" class="tab-label">portafolio </label>
+            <label for="tab-contacto" class="tab-label">contacto </label>
+        </aside>
+
+            <main><!---contenido principal-->
+            <!--panel inicio-->
+            <div id="panel-inicio" class="content-panel">
+                <h2>Bienvenido al inicio</h2>
+                <p>
+                 bienvenido a esta pagina que cambiara tu perspectiva de todo                 
+                </p>
+                <img class="inicio-banner" src="https://images.unsplash.com/photo-1526045478516-99145907023c?fm=jpg"  alt="banner de Bienvenida">
+                <div class="inicio-destacados">
+                    <div class="destacado">
+                        <h3>Belleza</h3>
+                        <p class="texto-oscuro">productos y tecnicas para realzar tu estilo natural</p>
+                    </div>
+                    <div class="destacado">
+                        <h3>calidad</h3>
+                        <p class="texto-oscuro">trabajamos con materiales de la mejor calidad.</p>
+                    </div>
+                    <div class="destacado">
+                        <h3>pasion</h3>
+                        <p class="texto-oscuro">cada proyecto lo hacemos con dedicacion y detalle</p>
+                    </div>
+                </div>  
+            </div>
+            <!--panel nosotros-->
+            <div id="panel-nosotros" class="content-panel">
+                <h2>Sobre nosotros</h2>
+                <p>aqui puedes conocernos un poco, en que personas pones tu confianza</p>
+                <div class="mision-vision">
+                    <div class="caja-mv">
+                        <h3>mision </h3>
+                        <p class="texto-oscuro">Ofrecer soluciones creativas y de calidad en el mundo de la belleza y el maquillaje,
+                            brindando a nuestros clientes una experiencia única que resalte su confianza y su estilo personal.</p>
+                    </div>
+                    <div class="caja-mv">
+                        <h3>vision</h3>
+                        <p class="texto-oscuro">Ser reconocidos como una empresa líder e innovadora en nuestro sector, destacando por
+                            nuestro talento humano, nuestra creatividad y nuestro compromiso con la excelencia.</p>
+                    </div>
+                </div>
+                <h3 class="subtitulo">Nuestro equipo</h3>
+                <div class="equipo">
+                    <div class="persona">
+                        <img src="https://picsum.photos/id/338/300/300" alt="foto de laura gomez">
+                        <h4>laura gomez</h4>
+                        <span>directora general</span>
+                    </div>
+                    <div class="persona">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?fm=jpg%E2%81%A0%EF%BF%BC" alt="Foto de Andrea Ruiz">
+                        <h4>Andrea Ruiz</h4>
+                        <span>Diseñadora web</span>
+                    </div>
+                    <div class="persona">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?fm=jpg⁠" alt="Foto de Camila Torres">
+                        <h4>Camila Torres</h4>
+                        <span>Maquilladora profesional</span>
+                </div>
+            </div>
+        </div>
+            <!--panel servicios-->
+            <div id="panel-servicios" class="content-panel">
+                <h2>Sobre nuestros servicios</h2>
+                <p>conoceras algunos de nuestros servicios.</p>
+            </div>
+            <!--panel portafolio-->
+            <div id="panel-portafolio" class="content-panel">
+                <h2>portafolios de proyectos</h2>
+                <p>aqui puedes ver algunos de nuestros proyectos.</p>
+                <div class="galeria">
+                    <article class="trabajo">
+                        <img src="https://picsum.photos/id/1011/400/260" alt="Maquillaje de novia">
+                        <div class="trabajo-info">
+                            <h4>Maquillaje de novia</h4>
+                            <p class="texto-oscuro">Look elegante y duradero para el día más especial.</p>
+                        </div>
+                    </article>
+                    <article class="trabajo">
+                        <img src="https://picsum.photos/id/1027/400/260" alt="Maquillaje de noche">
+                        <div class="trabajo-info">
+                            <h4>Maquillaje de noche</h4>
+                            <p class="texto-oscuro">Tonos intensos y acabados brillantes para eventos.</p>
+                        </div>
+                    </article>
+                    <article class="trabajo">
+                        <img src="https://picsum.photos/id/1005/400/260" alt="Maquillaje natural">
+                        <div class="trabajo-info">
+                            <h4>Maquillaje natural</h4>
+                            <p class="texto-oscuro">Piel luminosa y fresca para el uso diario.</p>
+                        </div>
+                    </article>
+                    <article class="trabajo">
+                        <img src="https://picsum.photos/id/1074/400/260" alt="Maquillaje artístico">
+                        <div class="trabajo-info">
+                            <h4>Maquillaje artístico</h4>
+                            <p class="texto-oscuro">Diseños creativos con color para sesiones de fotos.</p>
+                        </div>
+                    </article>
+                    <article class="trabajo">
+                        <img src="https://picsum.photos/id/1062/400/260" alt="Maquillaje de quinceañera">
+                        <div class="trabajo-info">
+                            <h4>Maquillaje de quinceañera</h4>
+                            <p class="texto-oscuro">Estilo juvenil y delicado para celebrar una fecha especial.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            
+            <!--panel contactos-->
+            <div id="panel-contacto" class="content-panel">
+                <h2>Contáctanos</h2>
+                <p>nuestros contactos.</p>
+                <div class="contacto-grid">
+                    <img class="contacto-logo" src="https://picsum.photos/id/64/200/200" alt="Logo">
+                    <ul class="contacto-datos">
+                        <li><strong>Teléfono:</strong> +57 300 000 0000</li>
+                        <li><strong>Correo:</strong> contacto@misitio.com</li>
+                        <li><strong>Dirección:</strong> Calle 00 # 00-00, Medellín</li>
+                        <li><strong>Horario:</strong> Lunes a viernes, 8:00 a.m. - 6:00 p.m.</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+     </div>
+</body>
+</html>

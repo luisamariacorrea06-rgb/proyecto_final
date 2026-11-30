@@ -1,0 +1,335 @@
+/*reset basico*/
+*{/*todo*/
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html,body{
+    background-color: azure;
+    color:black;
+    height: 100%;
+    overflow: hidden;
+}
+
+/*ocultar los input radio*/
+.tab-input{
+    display:none;
+}
+
+/*header*/
+header{
+    position: fixed;/*no se va a ocultar ni mover a nunca*/
+    top: 0;/*0 espacio e la ventana hacia abajo*/
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #f4c0e9;
+    color: aliceblue;
+    z-index: 100;/*esta propiedad permite que un elemento este sobre los demas*/
+    padding: 0.20px;
+    box-shadow: 0 12px 15px rgba(159,221, 71, 0.5);
+}
+
+.logo-area{
+    float: left;
+    height: 100%;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #38bdf8;
+    object-fit: cover; /*llenar el espacio*/
+}
+
+.logo-area h1{
+    font-size: 1.2rem;/*toma la M como la letra mas ancha del abc y 1 em o rem equivale a 16px*/
+    font-weight: 600;
+}
+
+.header-info{
+    float: right;
+    height: 100%;
+    line-height: 70px;
+    font-size: 0.9px;
+    color: aliceblue;
+    margin-right: 15px;
+}
+
+/*contendor general de la pagina*/
+.app-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    right: 0;
+    top: 80px;
+}
+/*navegacion lateral izquierda*/
+aside{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    background-color:deeppink;
+    border-right: 1px solid #eee;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+aside h3{
+    font-size: 0.8rem;
+    text-transform: uppercase; /*mayuscula lowercase miniscula capitalize primera en mayuscula*/
+    letter-spacing: 1px;/*espacio ntre las letras*/
+    color: #eee;
+    padding: 0  20px 10px 20px;
+}
+
+.tab-label {
+    display: block;
+    padding: 12px 20px ;
+    color: #f4c0e9;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    user-select: none;
+}
+
+.tab-label:hover{
+    background-color: darkorchid;
+    color: mediumorchid;
+}
+
+/*contendor de la derecha*/
+main{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 260px;
+    right: 0;
+    background-color: lightpink;
+    padding: 30px;
+    overflow-y: auto;/*para que en determinado caso el scroll solo se vea dentrro delcuarro*/
+}
+
+.content-panel{
+    display: none;
+    background:blanchedalmond;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 6px -1px  rgba(12,204, 188, 0.5);
+}
+.content-panel h2{
+    color: thistle;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+.content-panel p{
+    color:blueviolet;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/*selectores de estado cambiar de vista*/
+
+/*estilo para el boton activiado en el menu*/
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+#tab-portafolio:checked ~ .app-container aside label[for="tab-portafolio"],
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]
+{
+    background-color: antiquewhite;
+    color:blueviolet;
+    border-left-color: #2563ed; 
+}
+
+/*mostrar el panel correspondinete*/
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-portafolio:checked ~ .app-container main #panel-portafolio,
+#tab-contacto:checked ~ .app-container main #panel-contacto
+{
+    display:block;
+    animation:  fadeIn 0.3s ease-in-out;
+}
+
+/*texto en las secciones nuevas*/
+.texto-oscuro{
+    color: #333 !important;
+}
+
+.subtitulo{
+    color: deeppink;
+    margin: 25px 0 15px 0;
+    font-size: 1.4rem;
+}
+
+/*--- INICIO ---*/
+.inicio-banner{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px 0 20px 0;
+}
+
+.inicio-destacados{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.destacado{
+    background-color: #fff0fa;
+    border-top: 4px solid deeppink;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.destacado h3{
+    color: deeppink;
+    margin-bottom: 8px;
+}
+
+/*---- NOSOTROS --*/
+.mision-vision{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.caja-mv{
+    background-color: #fff0fa;
+    border-left: 5px solid deeppink;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.caja-mv h3{
+    color: deeppink;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.equipo{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.persona{
+    text-align: center;
+    background-color: #fff0fa;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.persona:hover{
+    transform: translateY(-5px);
+}
+
+.persona img{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid deeppink;
+    margin-bottom: 12px;
+}
+
+.persona h4{
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.persona span{
+    color: deeppink;
+    font-size: 0.9rem;
+}
+
+/*--- PORTAFOLIO ---*/
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.trabajo{
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trabajo:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(255, 20, 147, 0.35);
+}
+
+.trabajo img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.trabajo-info{
+    padding: 15px;
+}
+
+.trabajo-info h4{
+    color: deeppink;
+    margin-bottom: 6px;
+}
+
+.trabajo-info p{
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/*--- CONTACTO --*/
+.contacto-grid{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+    background-color: #fff0fa;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.contacto-logo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid deeppink;
+}
+
+.contacto-datos{
+    list-style: none;
+    color: #333;
+    line-height: 2;
+}
+
+.contacto-datos strong{
+    color: deeppink;
+}
+
+

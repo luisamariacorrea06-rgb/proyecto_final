@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+ <body class="bg-gray-100 text-gray-800">
+    <header class="max-w-5xl mx-auto px-6 pt-6">
+      <h1 class="text-3xl font-bold text-gray-800">Ejercicios de práctica</h1>
+      <p class="text-gray-300 mt-3"> <a href="index.html" class="text-blue-600 hover:underline">Volver al inicio</a></p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-3 py-10 space-y-12">
+
+      <section>
+        <h2 class="text-xl font-bold text-gray-800 mb-4"> Encabezado</h2>
+        <nav class="flex items-center justify-between px-6 py-4 bg-white shadow-sm rounded-lg">
+          <span class="font-bold text-xl text-gray-800">Mi Sitio</span>
+          <div class="flex gap-6">
+            <a href="#" class="text-gray-600 hover:text-gray-700">Inicio</a>
+            <a href="#" class="text-gray-600 hover:text-gray-700">Acerca de</a>
+          </div>
+        </nav>
+      </section>
+
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-800 mb-4">Perfil</h2>
+        <div class="flex justify-center">
+          <div class="bg-white rounded-2xl shadow-lg p-8 max-w-xs w-full text-center">
+            <div class="w-24 h-24 rounded-full bg-gray-200 mx-5"></div>
+            <h3 class="text-xl font-bold text-gray-600 mt-4">Luisa correa</h3>
+            <p class="text-gray-500 mt-1">Estudiante de desarrollo web</p>
+            <button class="mt-3 bg-blue-600 hover:bg-blue-700 transition-colors text-white px-8 py-4 rounded-lg">
+              Ver perfil
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-gray-800 mb-4">Lista de tareas</h2>
+        <ul class="max-w-md space-y-3">
+          <li class="bg-white border border-gray-200 rounded-lg p-4 line-through text-gray-400">
+            Tailwind
+          </li>
+          <li class="bg-white border border-gray-200 rounded-lg p-4 text-gray-400">
+            Practica
+          </li>
+          <li class="bg-white border border-gray-200 rounded-lg p-4 text-gray-400">
+            Ejercicios
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-6xl font-bold text-gray-800 mb-4"> Galería</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-pink-300 text-white font-bold rounded-xl h-32 flex items-center justify-center">rosita</div>
+          <div class="bg-orange-300 text-white font-bold rounded-xl h-32 flex items-center justify-center">Naranjita</div>
+          <div class="bg-yellow-300 text-white font-bold rounded-xl h-32 flex items-center justify-center">amarillito</div>
+          <div class="bg-blue-300 text-white font-bold rounded-xl h-32 flex items-center justify-center">azulito</div>
+          <div class="bg-blue-600 text-white font-bold rounded-xl h-32 flex items-center justify-center">Azul</div>
+          <div class="bg-red-300 text-white font-bold rounded-xl h-32 flex items-center justify-center">rojito</div>
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-gray-800 mb-4"> Formulario de registro</h2>
+        <form class="max-w-md mx-auto bg-white p-6 rounded-2xl shadow-md space-y-4">
+          <div>
+            <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+            <input id="nombre" type="text" placeholder="Tu nombre"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Correo</label>
+            <input id="email" type="email" placeholder="tucorreo@ejemplo.com"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+          </div>
+          <div>
+            <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Contraseña</label>
+            <input id="password" type="password"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+          </div>
+          <button class="w-full bg-green-600 hover:bg-green-700 transition-colors text-white py-2 rounded-lg">
+            Crear cuenta
+          </button>
+        </form>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-gray-800 mb-4">Precios</h2>
+        <div class="flex flex-col lg:flex-row gap-6">
+
+          <div class="flex-1 bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+            <h3 class="text-lg font-bold text-gray-800">Básico</h3>
+            <ul class="mt-4 space-y-2 text-gray-600">
+              <li> proyecto 1</li>
+              <li>Soporte por correo</li>
+            </ul>
+            <button class="mt-6 w-full border border-gray-300 hover:bg-gray-50 transition-colors text-gray-700 py-2 rounded-lg">Elegir Básico</button>
+          </div>
+
+          <div class="flex-1 bg-white rounded-4xl border-2 border-blue-500 shadow-2xl p-5">
+            <h3 class="text-lg font-bold text-blue-300">Pro</h3>
+            <ul class="mt-4 space-y-4 text-gray-600">
+              <li>10 proyectos</li>
+              <li>Soporte prioritario</li>
+              <li>Estadísticas avanzadas</li>
+            </ul>
+            <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 transition-colors text-white py-6 rounded-lg">Elegir Pro</button>
+          </div>
+
+          <div class="flex-5 bg-white rounded-4xl border border-gray-400 shadow-sm p-2">
+            <h3 class="text-lg font-bold text-gray-800">Empresas</h3>
+            <ul class="mt-3 space-y-2 text-gray-600">
+              <li>Proyectos ilimitados</li>
+              <li>Soporte 24/7</li>
+              <li>Usuarios del equipo</li>
+            </ul>
+            <button class="mt-6 w-full border border-gray-300 hover:bg-gray-70 transition-colors text-gray-700 py-5 rounded-lg">Elegir Empresas</button>
+          </div>
+        </div>
+      </section>
+    </main>
+</body>
+</html>
